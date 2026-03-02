@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floating Articles</title>
+    <style>
+        body {
+            background-color: rgb(255, 5, 255);
+        }
+
+        .article {
+            float: left;
+            width: 300px;
+            height: 150px;
+            margin: 10px;
+            background-color: rgb(205, 204, 204);
+        }
+
+        .full-articale {
+            background-color: #FF66FF;
+            border-top: 2px solid black;
+            border-bottom: 2px solid black;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            clear: both;
+            /* Ensures it stays below the floating boxes */
+            height: 60px;
+            /* Fixed height to force scrollbar */
+            overflow-y: scroll;
+            /* Adds the vertical scrollbar */
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Floating Articles</h2>
+    <div class="article">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris.
+            Maecenas congue ligula ac quam viverra nec consectetur ante hendrerit. Donec et mollis dolor.</p>
+    </div>
+    <div class="article">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris.
+            Maecenas congue ligula ac quam viverra nec consectetur ante hendrerit. Donec et mollis dolor.</p>
+    </div>
+    <div class="article">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris.
+            Maecenas congue ligula ac quam viverra nec consectetur ante hendrerit. Donec et mollis dolor.</p>
+    </div>
+
+    <div class="full-articale">
+        <h3>Full Article</h3>
+        <p>This is a full-width article that appears below the floating articles. It has a fixed height and a vertical
+            scrollbar to demonstrate overflow behavior.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris.
+            Maecenas congue ligula ac quam viverra nec consectetur ante hendrerit. Donec et mollis dolor.Lorem ipsum
+            dolor sit amet, consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris. Maecenas congue
+            ligula ac quam viverra nec consectetur ante hendrerit. Donec et mollis dolor.Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris. Maecenas congue ligula ac quam
+            viverra nec consectetur ante hendrerit. Donec et mollis dolor.Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris. Maecenas congue ligula ac quam viverra nec
+            consectetur ante hendrerit. Donec et mollis dolor.Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Donec a diam lectus. Sed sit amet ipsum mauris. Maecenas congue ligula ac quam viverra nec consectetur ante
+            hendrerit. Donec et mollis dolor.Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a diam
+            lectus. Sed sit amet ipsum mauris. Maecenas congue ligula ac quam viverra nec consectetur ante hendrerit.
+            Donec et mollis dolor.
+        </p>
+    </div>
+
+    <div class="article">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris.
+            Maecenas congue ligula ac quam viverra nec consectetur ante hendrerit. Donec et mollis dolor.</p>
+    </div>
+    <div class="article">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris.
+            Maecenas congue ligula ac quam viverra nec consectetur ante hendrerit. Donec et mollis dolor.</p>
+    </div>
+</body>
+
+</html>

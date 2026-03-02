@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: linear-gradient(to right, #a020f0,#C400C4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* main container */
+.login-card {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    width: 700px;
+    overflow: hidden;
+    align-items: center;
+}
+
+/* image on left */
+.side-img img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    padding-left: 10px;
+    padding: 40px;
+}
+
+/* form right side */
+.form-side {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* input */
+.input-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+input {
+    width: 100%;
+    padding: 15px 15px 15px 40px;
+    border: none;
+    background-color: #f2f2f2;
+    border-radius: 25px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    background-color: #39b54a;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* footer */
+.footer-links {
+    font-size: 14px;
+    color: #555;
+}
+
+a {
+    color: #39b54a;
+    text-decoration: none;
+}
+
+.create-account {
+    margin-top: 25px;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+}

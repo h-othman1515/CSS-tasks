@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(255, 241, 187);
+}
+
+.article{
+    background-color: rgb(255, 255, 255);
+    width: 600px;
+    height: 200px;
+    text-align: left;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid black;
+}
+
+.mark1{
+    background-color: rgb(77, 201, 210);
+    font-weight: bold;
+    padding: 0.5px;
+    font-size: 14px;
+}
+
+.mark2{
+    background-color: rgb(234, 235, 160);
+    font-weight: bold;
+    padding: 0.5px;
+    font-size: 14px;
+}
+
+.special{
+   border: 3px dashed red;
+   color: red;
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox 2</title>
+    <style>
+        /* flexbox */
+        .flex-container {
+            display: flex;
+            flex-wrap: wrap;
+            border: 5px solid goldenrod;
+            max-width: 800px;
+        }
+
+        .flex-item {
+            color: white;
+            font-size: 56px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100px;
+            width: 25%;
+            box-sizing: border-box;
+        }
+
+        /* grid */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0px;
+            border: 5px solid goldenrod;
+            max-width: 800px;
+        }
+
+        .grid-item {
+            color: white;
+            font-size: 56px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100px;
+        }
+
+        h1 {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>FlexBox</h1>
+    <div class="flex-container">
+        <div class="flex-item" style=" background-color: #1abc9c;">1</div>
+        <div class="flex-item" style="background-color: #3498db;">2</div>
+        <div class="flex-item" style="background-color: #9b59b6;">3</div>
+        <div class="flex-item" style="background-color: #34495e;">4</div>
+        <div class="flex-item" style="background-color: #f1c40f;">5</div>
+        <div class="flex-item" style="background-color: #e67e22;">6</div>
+        <div class="flex-item" style="background-color: #e74c3c;">7</div>
+        <div class="flex-item" style="background-color: #bdc3c7;">8</div>
+        <div class="flex-item" style="background-color: #2ecc71;">9</div>
+        <div class="flex-item" style="background-color: #16a085;">10</div>
+    </div>
+
+    <h1>Grid</h1>
+    <div class="grid-container">
+        <div class="grid-item" style=" background-color: #1abc9c;">1</div>
+        <div class="grid-item" style="background-color: #3498db;">2</div>
+        <div class="grid-item" style="background-color: #9b59b6;">3</div>
+        <div class="grid-item" style="background-color: #34495e;">4</div>
+        <div class="grid-item" style="background-color: #f1c40f;">5</div>
+        <div class="grid-item" style="background-color: #e67e22;">6</div>
+        <div class="grid-item" style="background-color: #e74c3c;">7</div>
+        <div class="grid-item" style="background-color: #bdc3c7;">8</div>
+        <div class="grid-item" style="background-color: #2ecc71;">9</div>
+        <div class="grid-item" style="background-color: #16a085;">10</div>
+    </div>
+</body>
+
+</html>

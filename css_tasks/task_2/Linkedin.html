@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linked In</title>
+    <link rel="stylesheet" href="Linkedin.css">
+</head>
+
+<body>
+    <img class="upper-logo" src="C:\Users\user\Desktop\css_tasks\images\linkedin.png" alt="LinkedIn Logo">
+    
+    <!-- form Begin -->
+    <div class="form-div">
+        <!-- header -->
+        <h2>Sign In</h2>
+        <p>Stay updated on your professional world</p>
+
+        <!-- Start of Form -->
+        <form action="/submit_form" method="post">
+            <input type="email" id="email" name="email" placeholder="Email or Phone" required><br><br>
+            <div class="password-container">
+                <input type="password" id="password" name="password" placeholder="Password" required>
+                <a class="link show-link" href="#">Show</a>
+            </div>
+
+            <a class="link" href="#">Forgot Password?</a><br><br>
+
+            <input type="submit" value="Sign In">
+
+            <div class="divider"><span>or</span></div>
+            <input id="apple-signin" type="submit" value="sign in with apple"><br><br>
+        </form>
+    </div>
+    <!-- End of Form -->
+
+    <p>New to LinkedIn? <a class="link" href="#">Join now</a></p>
+
+    <!-- footer -->
+    <footer>
+        <div class="footer-container">
+            <span class="copyright">
+                <img class="bottom-logo" src="C:\Users\user\Desktop\css_tasks\images\linkedin_black.png"
+                    alt="LinkedIn Logo">© 2021
+            </span>
+            <ul class="footer-links">
+                <li><a href="#">user Agreement</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Community Guidelines</a></li>
+                <li><a href="#">Cookie Policy</a></li>
+                <li><a href="#">Copyright Policy</a></li>
+                <li><a href="#">Language</a></li>
+                <select name="language" id="language">
+                    <option value="english">English</option>
+                    <option value="hindi">Arabic</option>
+                    <option value="french">French</option>
+                    <option value="spanish">Spanish</option>
+                </select>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Form 1 -->
+</body>
+
+</html>

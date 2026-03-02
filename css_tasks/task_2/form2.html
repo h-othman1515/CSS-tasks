@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 2</title>
+    <link rel="stylesheet" href="form2.css">
+</head>
+
+<body>
+    <div class="form-div">
+        <h2>Login</h2>
+        <!-- Start of Form -->
+        <form action="/submit_form" method="post">
+            <input type="email" id="email" name="email" placeholder="Email" required><br><br>
+            <input type="password" id="password" name="password" placeholder="Password" required><br>
+            
+            <div class="check-container">
+                <input type="checkbox" id="showPassword" name="showPassword">
+                <label for="showPassword">Show Password</label>
+            </div>
+
+            <input type="submit" value="Sign In">
+            <br><br>
+
+            Forgot <a href="#">Username / Password?</a><br><br>
+            Dont Have An Account? <a href="#">Signup</a>
+        </form>
+    </div>
+</body>
+
+</html>

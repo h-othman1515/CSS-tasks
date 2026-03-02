@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexBox 1</title>
+    <style>
+        body {
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .two-parts {
+            display: flex;
+            width: 50%;
+            height: 100%;
+            justify-content: center;
+            align-items: center;
+            font-size: xx-large;
+            color: white;
+            border: 1px solid black;
+        }
+
+        .fisrt-part {
+            background-color: lightblue;
+        }
+        .second-part {
+            background-color: lightcoral;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="fisrt-part two-parts">
+            First Part
+        </div>
+        <div class="second-part two-parts">
+            Second Part
+        </div>
+    </div>
+</body>
+</html>
